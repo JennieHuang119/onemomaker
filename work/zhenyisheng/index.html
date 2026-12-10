@@ -463,6 +463,7 @@ a.work .cap h4{transition:opacity .3s}a.work:hover .cap h4{opacity:.6}
 .ph-img{aspect-ratio:1}.br-img{aspect-ratio:12938/5625}
 .ph-img img,.br-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
 .ph-img img.on,.br-img img.on{opacity:1}
+.br-img img.nb{object-fit:contain;background:#f4f4f6;padding:4% 0;box-sizing:border-box}
 .ig-a{display:flex;gap:11px;padding:9px 10px 6px}
 .ig-a svg{width:16px;height:16px;fill:none;stroke:#262626;stroke-width:1.6;stroke-linejoin:round}
 .ig-a svg.r{margin-left:auto}
@@ -587,6 +588,8 @@ a.work .cap h4{transition:opacity .3s}a.work:hover .cap h4{opacity:.6}
 .cp-four img{display:block;width:100%;aspect-ratio:4625/4167;object-fit:cover}
 .cp-four.sq img{aspect-ratio:1}
 #cs-sheet.sq .sh-slide>img,#cs-sheet.sq .sh-thumbs img{aspect-ratio:1}
+.r45 .cp-four img,#cs-sheet.r45 .sh-slide>img,#cs-sheet.r45 .sh-thumbs img{aspect-ratio:4/5}
+.r45 .pf-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.r45 .pf-grid>*{min-width:0;aspect-ratio:4/5!important}.r45 .pf-grid button{aspect-ratio:4/5}.case-posts.r45 .pf-grid button img,.r45 .pf-grid button img{aspect-ratio:auto}
 .cp-four span{position:absolute;left:8px;top:8px;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.92);font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:10px;color:var(--ink);display:flex;align-items:center;justify-content:center}
 .cp-fb{max-width:100%;background:#fff;box-shadow:0 18px 36px -24px rgba(1,69,90,.35)}
 .cp-fb img{display:block;width:100%;object-fit:cover}.cp-fb .w{aspect-ratio:2/1}
@@ -1348,13 +1351,13 @@ html:has(#wl) .cur{opacity:0!important}
        zh:['Green & Grin 是一個以健康、愉悅與生活感為核心的沙拉品牌。','我們相信，營養不只是均衡的選擇，更是一場充滿陽光與笑容的生活日常。','靈感來自 Amalfi Coast 的明亮海風與義式生活態度，在自然、柔和的色彩之間，傳遞一種從容而有節奏的生活方式 —— 讓健康變得有趣，讓日常也能多一點儀式感。'],
        en:['Green & Grin is a salad brand built around the essence of health, joy, and everyday living.','We believe that nutrition is more than balance — it’s a sunlit expression of joy woven into daily life.','Inspired by the bright breeze and effortless charm of the Amalfi Coast, we embrace soft, natural tones to convey a calm yet vibrant rhythm of living — where wellness feels fun, and every day holds a touch of ritual.']}},
      imgs:['works/greengrin/g1b.jpg','works/greengrin/g2d.jpg','works/greengrin/g3c.jpg','works/greengrin/g4.jpg','works/greengrin/g5.jpg',['works/greengrin/g6.jpg','works/greengrin/g7.jpg','works/greengrin/g10.jpg'],['works/greengrin/g8.jpg','works/greengrin/g9.jpg']]},
-    {id:'taikitang',tags:['廣告素材','社群貼文'],t:'太極堂本草 官網與社群視覺',m:'廣告素材',s:4,client:'太極堂本草',year:'2025',scope:'官網輪播、社群貼文、橫幅',
+    {id:'taikitang',tags:['廣告素材','社群貼文'],t:'太極堂本草 官網與社群視覺',m:'廣告素材',s:4,client:'太極堂本草',year:'2025–2026',scope:'官網輪播、社群貼文、橫幅',
      desc:['以「漢方 × 當代養生」為核心命題，本專案為太極堂本草打造一系列品牌廣告與社群視覺設計。','透過視覺語彙的再造，將品牌深厚的漢方底蘊轉化為貼近現代生活的溫潤敘事。','其中藉由 AI 生成技術延展畫面構圖，再以後製精修去補足光影層次與細節紋理，最後再做視覺色彩的統一。','將原始素材升級為更具完整度與美感一致性的設計素材，作為廣告主視覺與社群推廣圖的核心基底。'],
      descEn:['With “Herbal Tradition × Contemporary Wellness” as the central theme, this project for Taiji Tang Herbal presents a series of brand advertisements and social visual designs.','Through the reinvention of visual language, the brand’s profound herbal heritage is transformed into a warm and relatable contemporary narrative.','AI image generation technology was applied to extend and refine the composition, followed by meticulous post-production to enhance lighting, depth, and texture details. A unified color direction was then developed to harmonize the overall visual tone.','These processes elevated the original materials into cohesive, high-fidelity design assets that serve as the foundation for the brand’s advertising key visuals and social campaigns.'],
      ig:{handle:'taijitang.tw',name:'太極堂本草🍃',avatar:'works/taikitang/avatar.jpg',bio:['🌿五代傳承·百年漢方中藥店','嚴選天然藥材，無化學加工','產地直送，品質保證','.','針對現代人習性與不同通病','研製「漢方茶包」與「漢方保健品」','溫和調養體質，解決根本問題，是我們的衷旨']},
      cover:'works/taikitang/cover.jpg',hero:'works/taikitang/cover.jpg',
      imgs:[{label:'Website Hero · 官網首頁輪播',fade:[1,2,3,4,5,6,7,8].map(n=>'works/taikitang/s'+n+'.jpg')}],
-     sets:{label:'Product Series · Post & Banner',items:['菊花茶','如燕茶','黑豆茶','胭脂茶','體驗訂製保養','芋見你的時光','企業尊榮禮贈','清零救星纖雲露','由內而外的極致呵護','每日輕盈排空','14 天自然美感','金麵食茶','它・終於來了','寵粉盛典','光之鹿膠原胜肽','寵粉慶典','高效精準日常補充','膠原蛋白大升級','品牌大使生日','不如睡前補這包','想要 Q 嫩肌','別人還在顧火','順暢節奏別跟著放','深夜的 Me Time'].map((n,i)=>[n,i+1]).map(([n,k])=>({name:n,post:'works/taikitang/p'+k+'.jpg',banner:'works/taikitang/n'+k+'.jpg'}))}},
+     sets:{label:'Product Series · Post & Banner',items:[['熱銷萬包',31],['你是哪一種卡關族',30],['內服保養',29],['睡前補膠原',28],['寶貝的防護小精靈',32,0],['睡前 3 秒保養',27],['早 C 晚 A 公式',26],['有感好評回饋',25],['菊花茶',1],['如燕茶',2],['黑豆茶',3],['胭脂茶',4],['體驗訂製保養',5],['芋見你的時光',6],['企業尊榮禮贈',7],['清零救星纖雲露',8],['由內而外的極致呵護',9],['每日輕盈排空',10],['14 天自然美感',11],['金麵食茶',12],['它・終於來了',13],['寵粉盛典',14],['光之鹿膠原胜肽',15],['寵粉慶典',16],['高效精準日常補充',17],['膠原蛋白大升級',18],['品牌大使生日',19],['不如睡前補這包',20],['想要 Q 嫩肌',21],['別人還在顧火',22],['順暢節奏別跟著放',23],['深夜的 Me Time',24]].map(([n,k,b])=>({name:n,post:'works/taikitang/p'+k+'.jpg',banner:b===0?null:'works/taikitang/n'+k+'.jpg'}))}},
     {id:'morita',tags:['社群貼文','廣告素材'],t:'森田藥粧 社群貼文',m:'社群貼文',s:3,client:'森田藥粧 Dr.Morita',year:'2025',scope:'IG 輪播貼文、FB 貼文',
      desc:'為森田藥粧在全聯、momo、屈臣氏、蝦皮等銷售通路的檔期活動，設計 IG 輪播與 FB 社群貼文。每篇貼文搭配通路的代表色，同時維持森田藥粧一致的產品視覺。',
      descEn:['Instagram carousels and Facebook posts designed for Dr. Morita’s seasonal campaigns across retail channels including PX Mart, momo, Watsons and Shopee. Each post adopts the signature color of its channel while keeping Dr. Morita’s product visuals consistent.'],
@@ -1464,7 +1467,44 @@ html:has(#wl) .cur{opacity:0!important}
      desc:['Future Salad 全清 高纖新沙拉飲的 Amazon A+ Content 設計，目的在以高辨識度的資訊結構與視覺層次，強化品牌的「科技 × 健康 × 便捷」印象，並提升產品轉換率。'],
      descEn:['This Amazon A+ Content page designed for Future Salad aims to strengthen the brand image of Technology × Health × Convenience through a highly recognizable information structure and clear visual hierarchy, while enhancing overall product conversion performance.'],
      cover:'works/futuresalad/cover.jpg',hero:'works/futuresalad/cover.jpg',imgs:['works/futuresalad/cover.jpg'],
-     longpage:{label:'Amazon A+ Content · 完整頁面',parts:[1,2,3,4,5].map(n=>'works/futuresalad/a'+n+'.jpg')}}];
+     longpage:{label:'Amazon A+ Content · 完整頁面',parts:[1,2,3,4,5].map(n=>'works/futuresalad/a'+n+'.jpg')}},
+    {id:'7wax',alt:'車用蠟品牌 Logo 與品牌識別設計 7WAX',t:'7WAX 品牌識別設計',m:'Logo 與品牌設計',s:3,client:'7WAX',year:'2024',scope:'Logo、名片、瓶身包裝',
+     desc:'7WAX 是專注於汽車美容與漆面保養的車用蠟品牌。品牌識別以速度感與俐落線條為核心，標準字以斜切的字形呈現車身流動的光澤與駕馭感；整體以黑色為基調，搭配燙金名片與黑白對比的瓶身包裝，傳達專業、精緻且值得信賴的品牌形象。',
+     descEn:['7WAX is a car wax brand dedicated to automotive detailing and paint care. The identity is built on a sense of speed and clean lines — the slanted letterforms of the logotype capture the flowing gloss of a car body and the feeling of being in control. Set against a black palette, with gold-foil business cards and high-contrast black-and-white bottle packaging, the brand comes across as professional, refined and trustworthy.'],
+     cover:'works/7wax/cover.jpg',imgs:['works/7wax/1.jpg','works/7wax/2.jpg','works/7wax/3.jpg','works/7wax/4.jpg']},
+    {id:'lumierexin',alt:'美學沙龍療程價目表設計 Lumière Xin',t:'Lumière Xin 療程價目表',m:'菜單',s:4,client:'Lumière Xin',year:'2025',scope:'活動價目表',
+     desc:'為 Lumière Xin 設計的限定修護回饋活動價目表，涵蓋育髮頭皮與肌膚修護兩大系列療程。版面以大理石紋理與柔和的奶茶金色調為基底，搭配襯線字體與清楚的價格層級，讓顧客能快速比較療程方案，同時延續美學空間的溫柔質感。',
+     descEn:['A limited-time treatment price list designed for Lumière Xin, covering two series: scalp and hair care, and skin repair. Set on a marble texture in soft milk-tea and gold tones, with serif type and a clear pricing hierarchy, the layout helps guests compare treatment options at a glance while carrying the gentle, refined feel of the salon.'],
+     cover:'works/lumierexin/cover.jpg',hero:'works/lumierexin/cover.jpg',imgs:['works/lumierexin/cover.jpg']},
+    {id:'yiliujiu',alt:'智能家電商品 DM 設計 壹陸玖商號',t:'壹陸玖商號 小米智能家電 DM',tags:['DM 文宣'],m:'DM 文宣',s:5,client:'壹陸玖商號',year:'2024',scope:'商品 DM',
+     desc:'為壹陸玖商號設計的小米智能家電商品 DM。以清爽的藍綠漸層呼應家電的科技感，將多項商品以網格整齊排列，搭配醒目的紅色價格標籤與 QR Code，讓顧客一眼掌握商品與優惠資訊，並能快速連結線上購買。',
+     descEn:['A product flyer for Xiaomi smart home appliances, designed for 壹陸玖商號. A fresh blue-green gradient echoes the tech feel of the products, which are laid out in a tidy grid with eye-catching red price tags and QR codes — so customers can take in the products and offers at a glance and go straight to buying online.'],
+     cover:'works/yiliujiu/cover.jpg',hero:'works/yiliujiu/cover.jpg',imgs:['works/yiliujiu/cover.jpg','works/yiliujiu/1.jpg']},
+    {id:'taikitangdm',alt:'保健品新品上市 DM 設計 太極堂本草',t:'太極堂本草 光之鹿膠原胜肽 DM',tags:['DM 文宣'],m:'DM 文宣',s:4,client:'太極堂本草',year:'2026',scope:'新品上市 DM',
+     desc:'為太極堂本草新品「光之鹿膠原胜肽」設計的上市 DM。以柔霧玫瑰粉為主色，搭配鹿角與產品包裝的插畫元素，呈現溫柔、精緻的美容保養氛圍；版面以大面積的產品視覺吸引目光，再用編號條列三大產品特色，讓消費者快速理解產品亮點。',
+     descEn:['A launch flyer for Lumideer Collagen Peptides, a new product from Taiji Tang Herbal. A soft, misty rose palette paired with antler motifs and the product’s illustrated packaging creates a gentle, refined beauty-care mood. A large product visual draws the eye, while three numbered highlights let customers grasp the key benefits at a glance.'],
+     cover:'works/taikitangdm/cover.jpg',hero:'works/taikitangdm/cover.jpg',imgs:['works/taikitangdm/cover.jpg','works/taikitangdm/1.jpg']},
+    {id:'heyuan',alt:'企業信封設計 禾源外商租屋管理公司',t:'禾源外商租屋 信封設計',m:'信封設計',s:2,client:'禾源外商租屋管理公司',year:'2023',scope:'中式信封、西式信封',
+     desc:'為禾源外商租屋管理公司設計的企業信封，包含中式與西式兩種尺寸。以深藍色傳達專業、穩重的企業形象，並以建築線條延伸出層疊的幾何圖形，呼應房屋租賃與管理的服務；正反兩面分別使用深藍與白色版本，讓信封在不同用途下都保有一致的品牌識別。',
+     descEn:['Corporate envelopes designed for HeYuan Real Estate Agency, in both vertical and horizontal formats. Deep navy conveys a professional, dependable image, while layered geometric shapes drawn from architectural lines echo the company’s rental and property management services. Navy and white versions keep the brand identity consistent across different uses.'],
+     cover:'works/heyuan/cover.jpg',hero:'works/heyuan/cover.jpg',imgs:['works/heyuan/cover.jpg','works/heyuan/1.jpg','works/heyuan/2.jpg']},
+    {id:'tetsu',alt:'財經創作者 IG 輪播貼文設計 Tetsu',t:'財經創作者 Tetsu IG 輪播貼文',m:'社群貼文',s:6,client:'財經創作者 Tetsu',year:'2026',scope:'IG 輪播貼文',
+     desc:'為財經創作者 Tetsu 設計的一系列 IG 知識型輪播貼文，主題涵蓋退休規劃、收入與工作、借貸策略、投資組合與股市心態。以品牌藍搭配亮黃色重點字，建立一眼就能辨識的系列感；再以 Tetsu 的插畫頭像串起每一篇內容，將艱澀的理財觀念拆解成好讀、好收藏的圖文。',
+     descEn:['A series of educational Instagram carousel posts for finance creator Tetsu, covering retirement planning, income and careers, borrowing strategies, investment portfolios and market mindset. A signature blue paired with bright yellow highlights creates an instantly recognizable series, while Tetsu’s illustrated avatar ties every post together — breaking complex financial ideas down into content that is easy to read and worth saving.'],
+     cover:'works/tetsu/cover.jpg',hero:'works/tetsu/cover.jpg',imgs:['works/tetsu/cover.jpg'],
+     posts:{label:'Social Posts · 社群貼文',page:'テツ Tetsu',ar:'4/5',avatar:'works/tetsu/avatar.jpg',bio:[],items:[
+       {pf:'ig',ch:'',name:'你的退休不該被年齡決定',n:7},
+       {pf:'ig',ch:'',name:'你的收入真的夠穩嗎？',n:7},
+       {pf:'ig',ch:'',name:'如何快速達到百萬年薪',n:6},
+       {pf:'ig',ch:'',name:'富人為何敢借錢？',n:7},
+       {pf:'ig',ch:'',name:'如何運用負債提升財富',n:10},
+       {pf:'ig',ch:'',name:'談錢不俗氣，不談理財才可怕',n:9},
+       {pf:'ig',ch:'',name:'股市大跌怎麼辦？',n:8},
+       {pf:'ig',ch:'',name:'什麼是一份好工作？',n:10}].map((o,i)=>Object.assign(o,{slides:Array.from({length:o.n},(_,j)=>'works/tetsu/'+(i+1)+'-'+(j+1)+'.jpg')}))}},
+    {id:'chengxin',alt:'房仲業務個人 DM 設計 澄新房屋',t:'澄新房屋 業務形象 DM',tags:['DM 文宣'],m:'DM 文宣',s:3,client:'澄新房屋',year:'2025',scope:'業務個人形象 DM',
+     desc:'為澄新房屋不動產業務設計的個人形象 DM，介紹租賃、管理與銷售的一站式房產服務。以溫暖的米白與金棕色調搭配明亮的居家照片，傳遞安心、可信賴的專業形象；版面以編號條列服務重點與承諾，並放上業務照片與 LINE QR Code，讓屋主能快速理解服務內容並直接聯繫。',
+     descEn:['A personal branding flyer for a real estate agent at Chengxin Realty, introducing a one-stop service covering rentals, property management and sales. Warm ivory and golden-brown tones paired with bright home photography convey a reassuring, trustworthy professional image. Numbered service highlights and commitments, along with the agent’s photo and a LINE QR code, help homeowners quickly understand the services and get in touch directly.'],
+     cover:'works/chengxin/cover.jpg',hero:'works/chengxin/cover.jpg',imgs:['works/chengxin/cover.jpg',['works/chengxin/1.jpg','works/chengxin/2.jpg']]}];
   {const yr=w=>{const m=String(w.year||'').match(/\d{4}/g);return m?+m[m.length-1]:0};works.sort((a,b)=>yr(b)-yr(a))}// 依年份由新到舊
   // ----- 關於頁：作品淡入淡出輪播 -----
   (function(){
@@ -1520,13 +1560,13 @@ html:has(#wl) .cur{opacity:0!important}
   // ----- 作品分類篩選 -----
   (function(){
     const wf=document.getElementById('wf'),grid=document.getElementById('grid');if(!wf||!grid)return;
-    const items=[...grid.children],order=['Logo 與品牌設計','社群貼文','商品導購頁','廣告素材','活動主視覺','菜單','書冊','名片設計','LINE官方設計'];
+    const items=[...grid.children];items.forEach((el,k)=>el.style.setProperty('--k',Math.min(k,9)));const _o=0,order=['Logo 與品牌設計','社群貼文','商品導購頁','廣告素材','活動主視覺','菜單','書冊','名片設計','LINE官方設計'];
     const live=works.filter(w=>w.imgs);// 只用已上線的作品來分類
     const cats=order.filter(c=>live.some(w=>(w.tags||[w.m]).includes(c)));
     const count=c=>live.filter(w=>(w.tags||[w.m]).includes(c)).length;
     ['全部',...cats].forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===0);if(!i)b.className='on';
       b.innerHTML=c+(c==='全部'?'':'<span>'+count(c)+'</span>');b.onclick=()=>{wf.querySelectorAll('button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});
-        let n=0;items.forEach(el=>{const show=c==='全部'||(el.tagName==='A'&&el.dataset.cats.split('|').includes(c));el.hidden=!show;if(show){n++;el.classList.remove('wf-in');void el.offsetWidth;el.classList.add('wf-in')}});
+        let n=0;items.forEach(el=>{const show=c==='全部'||(el.tagName==='A'&&el.dataset.cats.split('|').includes(c));el.hidden=!show;if(show){el.style.setProperty('--k',Math.min(n,9));n++;el.style.animation='none';void el.offsetWidth;el.style.animation=''}});
         document.getElementById('wf-empty').hidden=n>0};wf.appendChild(b)});
   })();
   let fadeTimer=null;
@@ -1550,7 +1590,7 @@ html:has(#wl) .cur{opacity:0!important}
     let cur=0,touched=false,visible=false;
     const load=j=>{const im=Bn[j];if(im&&im.dataset.src){im.src=im.dataset.src;im.removeAttribute('data-src')}};
     const show=(j,auto)=>{cur=j;load(j);load((j+1)%Bn.length);Bn.forEach((im,x)=>im.classList.toggle('on',x===j));tiles.forEach((o,x)=>{o.classList.toggle('on',x===j);o.setAttribute('aria-selected',x===j)});
-      const [n,...rest]=tiles[j].getAttribute('aria-label').split(' ');box.querySelector('.cs-n').textContent=n;box.querySelector('.cs-name').textContent=rest.join(' ');
+      const [n,...rest]=tiles[j].getAttribute('aria-label').split(' ');box.querySelector('.cs-n').textContent=n;box.querySelector('.cs-name').textContent=rest.join(' ');{const fi=box.querySelector('.cs-browser figcaption i');if(fi)fi.textContent=Bn[j].classList.contains('nb')?'Instagram Post':'Website Banner'}
       if(auto&&body){const t=tiles[j],br=body.getBoundingClientRect(),tr=t.getBoundingClientRect();if(tr.top<br.top||tr.bottom>br.bottom)body.scrollTo({top:body.scrollTop+(tr.top-br.top)-br.height/3,behavior:'smooth'})}};
     const stop=()=>{if(touched)return;touched=true;clearInterval(setsTimer);box.classList.add('touched')};
     const mob=()=>matchMedia('(max-width:760px)').matches;
@@ -1575,7 +1615,7 @@ html:has(#wl) .cur{opacity:0!important}
     const fill=j=>{j=(j+tiles.length)%tiles.length;sheetIdx=j;const t=tiles[j],[n,...rest]=t.getAttribute('aria-label').split(' ');
       sheet.querySelector('.sh-n').textContent=n;sheet.querySelector('.sh-name').textContent=rest.join(' ');sheet.querySelector('.sh-c').textContent=n+' / '+String(tiles.length).padStart(2,'0');
       const po=sheet.querySelector('.sh-post'),ba=sheet.querySelector('.sh-ban');po.src=t.querySelector('img').src;po.alt=rest.join(' ')+' Instagram post';
-      ba.src=Bn[j].dataset.src||Bn[j].src;ba.alt=rest.join(' ')+' website banner';show(j)};
+      ba.src=Bn[j].dataset.src||Bn[j].src;ba.alt=rest.join(' ')+' website banner';{const sc=ba.closest('.sh-sec');if(sc)sc.hidden=Bn[j].classList.contains('nb')}show(j)};
     sheet.querySelector('.sh-prev').onclick=()=>fill(sheetIdx-1);sheet.querySelector('.sh-next').onclick=()=>fill(sheetIdx+1);
     const openSheet=j=>{fill(j);pn.scrollTop=0;sheet.hidden=false;document.documentElement.style.overflow='hidden';requestAnimationFrame(()=>requestAnimationFrame(()=>sheet.classList.add('open')));sheet.querySelector('.sh-x').focus({preventScroll:true})};
     tiles.forEach((t,j)=>{t.addEventListener('pointerenter',()=>load(j));t.addEventListener('focus',()=>load(j));t.onclick=()=>{stop();show(j);if(mob())openSheet(j)}});
@@ -1626,12 +1666,12 @@ html:has(#wl) .cur{opacity:0!important}
   function initPosts(host,w){
     clearInterval(postsTimer);postsTimer=null;
     const box=host.querySelector('[data-posts]');if(!box||!w.posts)return;
-    const P=w.posts,tiles=[...box.querySelectorAll('.pf-grid button')],stage=box.querySelector('.cp-stage'),body=box.querySelector('.ph-body');
+    const P=w.posts;box.classList.toggle('r45',P.ar==='4/5');const tiles=[...box.querySelectorAll('.pf-grid button')],stage=box.querySelector('.cp-stage'),body=box.querySelector('.ph-body');
     const e=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     const mob=()=>matchMedia('(max-width:760px)').matches;
     const layout=(it,alt)=>it.pf==='fb'&&!P.sq
       ?'<div class="cp-fb"><img class="w" src="'+it.slides[0]+'" alt="'+alt+' 1"><div class="fb-two">'+it.slides.slice(1).map((x,k)=>'<img src="'+x+'" alt="'+alt+' '+(k+2)+'">').join('')+'</div></div>'
-      :'<div class="cp-four'+(P.sq?' sq':'')+'"'+(P.sq?' style="grid-template-columns:repeat('+(it.slides.length===1?1:it.slides.length===3||it.slides.length===5||it.slides.length===6?3:it.slides.length>=7?4:2)+',minmax(0,1fr))'+(it.slides.length===1?';max-width:520px':'')+'"':'')+'>'+it.slides.map((x,k)=>'<figure><img src="'+x+'" alt="'+alt+' '+(k+1)+'"><span>'+(k+1)+'</span></figure>').join('')+'</div>';
+      :'<div class="cp-four'+(P.sq?' sq':'')+'"'+(P.sq||P.ar?' style="grid-template-columns:repeat('+(it.slides.length===1?1:it.slides.length===3||it.slides.length===5||it.slides.length===6?3:it.slides.length>=7?4:2)+',minmax(0,1fr))'+(it.slides.length===1?';max-width:520px':'')+'"':'')+'>'+it.slides.map((x,k)=>'<figure><img src="'+x+'" alt="'+alt+' '+(k+1)+'"><span>'+(k+1)+'</span></figure>').join('')+'</div>';
     let cur=0,touched=false,visible=false;
     const show=(j,auto)=>{cur=j;const it=P.items[j];
       tiles.forEach((o,x)=>{o.classList.toggle('on',x===j);o.setAttribute('aria-selected',x===j)});
@@ -1653,7 +1693,7 @@ html:has(#wl) .cur{opacity:0!important}
     sheet.querySelector('.sh-bg').onclick=close;sheet.querySelector('.sh-x').onclick=close;
     addEventListener('keydown',ev=>{if(ev.key==='Escape'&&sheet.classList.contains('open'))close()});
     addEventListener('hashchange',()=>{if(sheet.classList.contains('open'))close()},{once:true});
-    const track=sheet.querySelector('.sh-track'),media=sheet.querySelector('.sh-media');let si=0,sl=0,n=0;sheet.classList.toggle('sq',!!P.sq);
+    const track=sheet.querySelector('.sh-track'),media=sheet.querySelector('.sh-media');let si=0,sl=0,n=0;sheet.classList.toggle('sq',!!P.sq);sheet.classList.toggle('r45',P.ar==='4/5');
     const goSlide=k=>{sl=Math.max(0,Math.min(n-1,k));track.style.transform='translateX('+(-sl*100)+'%)';sheet.querySelectorAll('.sh-dots i').forEach((d,x)=>d.classList.toggle('on',x===sl));
       sheet.querySelectorAll('.sh-thumbs button').forEach((t,x)=>t.classList.toggle('on',x===sl));const c=sheet.querySelector('.sh-dots b');if(c)c.textContent=(sl+1)+' / '+n;
       sheet.querySelector('.sh-arr.l').hidden=n<2||sl===0;sheet.querySelector('.sh-arr.r').hidden=n<2||sl===n-1};
@@ -1683,6 +1723,8 @@ html:has(#wl) .cur{opacity:0!important}
     show(0);
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches)postsTimer=setInterval(()=>{if(!box.isConnected){clearInterval(postsTimer);return}if(visible&&!touched&&!mob())show((cur+1)%tiles.length,true)},3800);
   }
+  function caseAlign(){const hd=document.querySelector('#case .case-head'),bk=hd&&hd.querySelector('.case-back');if(!bk||!window.__stdTop||!bk.offsetParent)return;hd.style.paddingTop='0px';const y=bk.getBoundingClientRect().top+scrollY,T=window.__stdTop();hd.style.paddingTop=Math.max(0,Math.round(T-y))+'px'}
+  window.__caseAlign=caseAlign;addEventListener('resize',caseAlign);
   function renderCase(id){
     const list=works.filter(w=>w.imgs),w=list.find(x=>x.id===id);if(!w)return false;
     const i=list.indexOf(w),next=list[(i+1)%list.length];const host=document.getElementById('case');
@@ -1726,11 +1768,11 @@ html:has(#wl) .cur{opacity:0!important}
             '<div class="pf-head"><img class="pf-av" src="'+w.ig.avatar+'" alt="'+esc(w.client)+' 頭貼"><div class="pf-stats"><div><b>'+w.sets.items.length+'</b><span>貼文</span></div><div><i></i><span>粉絲</span></div><div><i></i><span>追蹤中</span></div></div></div>'+
             '<div class="pf-bio"><b>'+esc(w.ig.name)+'</b>'+w.ig.bio.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>'+
             '<div class="pf-tabs"><span class="on">▦</span><span>▷</span><span>☺</span></div>'+
-            '<div class="pf-grid" role="tablist" aria-label="選擇系列">'+w.sets.items.map((it,j)=>'<button type="button" role="tab" aria-selected="'+(j?'false':'true')+'" aria-label="'+String(j+1).padStart(2,'0')+' '+esc(it.name)+'"'+(j?'':' class="on"')+'><img src="'+it.post+'" alt="'+esc(it.name)+' Instagram post"'+(j>8?' loading="lazy"':'')+'><span class="pf-see" aria-hidden="true">看 Banner</span></button>').join('')+
+            '<div class="pf-grid" role="tablist" aria-label="選擇系列">'+w.sets.items.map((it,j)=>'<button type="button" role="tab" aria-selected="'+(j?'false':'true')+'" aria-label="'+String(j+1).padStart(2,'0')+' '+esc(it.name)+'"'+(j?'':' class="on"')+'><img src="'+it.post+'" alt="'+esc(it.name)+' Instagram post"'+(j>8?' loading="lazy"':'')+'><span class="pf-see" aria-hidden="true">'+(it.banner?'看 Banner':'看貼文')+'</span></button>').join('')+
               Array.from({length:(3-w.sets.items.length%3)%3},()=>'<i class="pf-ph"></i>').join('')+'</div></div><div class="pf-nav"><span>⌂</span><span>⌕</span><span>⊕</span><span>▷</span><img class="pf-me" src="brand/me.png" alt="ONEMO MAKER"></div>'+
           '</div></div><figcaption>Instagram · '+w.sets.items.length+' 則 · 可滑動</figcaption><p class="cs-hint cs-hint-m"><i class="tap" aria-hidden="true"></i>點貼文，看同組官網 banner</p></figure>'+
           '<figure class="cs-browser"><div class="br"><div class="br-bar"><i></i><i></i><i></i><span>taijitang5.com</span></div>'+
-            '<div class="br-img">'+w.sets.items.map((it,j)=>'<img '+(j?'data-src':'src')+'="'+it.banner+'" alt="'+esc(it.name)+' website banner"'+(j?'':' class="on"')+'>').join('')+'</div>'+
+            '<div class="br-img">'+w.sets.items.map((it,j)=>'<img '+(j?'data-src':'src')+'="'+(it.banner||it.post)+'" alt="'+esc(it.name)+(it.banner?' website banner':' Instagram post')+'" class="'+(j?'':'on')+(it.banner?'':' nb')+'">').join('')+'</div>'+
           '</div><figcaption><span class="cs-n">01</span> <b class="cs-name">'+esc(w.sets.items[0].name)+'</b><i>Website Banner</i></figcaption>'+
           '<p class="cs-hint"><i class="tap" aria-hidden="true"></i><span class="d">點選左邊的貼文，切換對應的官網 banner</span><span class="m">點下方手機裡的貼文，切換 banner</span></p></figure>'+
         '</div></div></section>':'')+
@@ -1865,6 +1907,7 @@ html:has(#wl) .cur{opacity:0!important}
     document.getElementById('cta').hidden=page==='contact';
     const t=(PAGES.includes(h)||page==='case')?null:document.getElementById(h);
     if(t&&t.offsetParent!==null){const y=t.getBoundingClientRect().top+scrollY-70;scrollTo({top:y})}else scrollTo({top:0});
+    if(page==='case'){caseAlign();setTimeout(caseAlign,60);setTimeout(caseAlign,400)}
     requestAnimationFrame(drawAll);
   }
   addEventListener('hashchange',route);
@@ -3002,36 +3045,32 @@ html.is-deck .dk-page{animation:none!important;transform:none!important;filter:n
 }
 @media (max-width:760px) and (max-height:650px){.sv-one .sv-inc{display:none}.sv-one .sv-note{display:none}.dk-p.sv-one .sv-ban,.dk-p.sv-one.cmp3 .sv-ban{height:84px}.dk-p.sv-one .sv-d{font-size:12px;line-height:1.6}}
 @media (max-width:760px) and (max-height:650px){#dkSvc .sv-rows li{grid-template-columns:104px minmax(0,1fr)!important;padding:6px 0}#dkSvc .sv-rows b{font-size:12px!important}#dkSvc .sv-rows span{font-size:11px!important;line-height:1.5}#dkSvc .sv-d{font-size:12px!important;line-height:1.6!important}}
-/* ===== 作品頁（橫向作品軌道） ===== */
-.wk-p .wf{margin:clamp(18px,3.6vh,36px) 0 0;gap:8px;flex-wrap:wrap}
-.wk-p .wf button{padding:7px 14px;font-size:13px;border-color:#e2e2e5;color:#5f5f67;background:#fff}
+/* ===== 作品頁（網格） ===== */
+.wk-p .wf{margin:clamp(18px,3.6vh,36px) calc((100vw - 100%)/-2) 0 0;gap:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-right:clamp(20px,6vw,120px)}
+.wk-p .wf::-webkit-scrollbar{display:none}
+.wk-p .wf button{flex:none;padding:7px 14px;font-size:13px;border-color:#e2e2e5;color:#5f5f67;background:#fff}
 .wk-p .wf button.on{background:#111;border-color:#111;color:#fff}
-.wk-rail{margin-top:clamp(18px,3.6vh,36px);margin-right:calc((100vw - 100%)/-2);position:relative}
-.wk-p #grid{display:flex!important;gap:clamp(14px,1.6vw,24px);margin:0;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding-right:clamp(20px,6vw,120px);cursor:grab;-webkit-overflow-scrolling:touch}
-.wk-p #grid::-webkit-scrollbar{display:none}
-.wk-p #grid.drag{cursor:grabbing;scroll-snap-type:none}.wk-p #grid.drag *{pointer-events:none}
-.wk-p #grid>.work{flex:none;width:var(--cw,clamp(220px,22vw,330px));scroll-snap-align:start;opacity:1!important;transform:none!important;text-decoration:none;color:#111}
+.wk-rail{margin-top:clamp(22px,4vh,40px);position:relative}
+.wk-p #grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,4.4vh,52px) clamp(16px,1.8vw,28px);margin:0}
+.wk-p #grid>.work{min-width:0;opacity:1!important;transform:none!important;text-decoration:none;color:#111;animation:wkIn .7s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--k,0)*50ms)}
 .wk-p #grid>.work[hidden]{display:none}
+@keyframes wkIn{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
 .wk-p .work .vis{position:relative;aspect-ratio:4/3;border-radius:5px;overflow:hidden;background:#f0f0f2}
 .wk-p .work .vis img,.wk-p .work .vis canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.16,1,.3,1)}
 .wk-p a.work:hover .vis img{transform:scale(1.04)}
 .wk-p .work .cap{padding-top:12px;display:flex;flex-direction:column;gap:4px}
 .wk-p .work .cap span{font-size:11.5px;letter-spacing:.12em;color:#8a8a92}
 .wk-p .work .cap h4{margin:0;font-size:clamp(14px,1.15vw,16px);font-weight:400;letter-spacing:.06em;line-height:1.5}
-.wk-ctl{margin-top:clamp(16px,3vh,30px);display:flex;align-items:center;gap:18px}
-.wk-n{font-family:Inter,var(--sans);font-size:12px;letter-spacing:.12em;color:#5f5f67;min-width:56px}
-.wk-bar{flex:1;max-width:280px;height:1px;background:#e2e2e5;position:relative;overflow:hidden}
-.wk-bar i{position:absolute;left:0;top:0;bottom:0;background:#111;width:20%;transition:transform .25s ease}
-.wk-b{appearance:none;border:0;background:none;padding:4px;cursor:pointer;color:#111;width:48px;transition:opacity .3s}
-.wk-b svg{width:48px;height:16px}.wk-b:disabled{opacity:.25;cursor:default}
-.dk-p.wk-p.cmp #grid>.work{--cw:clamp(200px,19vw,290px)}.dk-p.wk-p.cmp2 #grid>.work{--cw:clamp(180px,16vw,250px)}.dk-p.wk-p.cmp3 #grid>.work{--cw:clamp(160px,14vw,220px)}
+.wk-ctl{display:none!important}
+.wk-p .wf{display:none!important}/* 分類選單暫時拿掉 */
+.dk-p.wk-p{-webkit-mask-image:linear-gradient(to bottom,transparent 84px,#000 116px);mask-image:linear-gradient(to bottom,transparent 84px,#000 116px)}
 @media (max-width:760px){
-  .wk-p .wf{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc((100vw - 100%)/-2);padding-right:20px}
-  .wk-p .wf::-webkit-scrollbar{display:none}
-  .wk-p .wf button{flex:none;padding:6px 12px;font-size:12px}
-  .wk-p #grid>.work{--cw:68vw}
-  .dk-p.wk-p.cmp #grid>.work{--cw:62vw}.dk-p.wk-p.cmp2 #grid>.work{--cw:56vw}.dk-p.wk-p.cmp3 #grid>.work{--cw:50vw}
-  .wk-ctl{gap:12px}.wk-b{display:none}.wk-bar{max-width:none}
+  .wk-p .wf button{padding:6px 12px;font-size:12px}
+  .dk-p.wk-p{-webkit-mask-image:linear-gradient(to bottom,transparent 62px,#000 90px);mask-image:linear-gradient(to bottom,transparent 62px,#000 90px)}
+  .wk-p #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+  .wk-p .work .cap{padding-top:9px;gap:3px}
+  .wk-p .work .cap span{font-size:10.5px;letter-spacing:.08em}
+  .wk-p .work .cap h4{font-size:13px;letter-spacing:.03em;text-wrap:balance}
 }
 /* ===== 聯絡頁 ===== */
 .ct-two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);column-gap:clamp(32px,6vw,96px);align-items:start}
@@ -3516,9 +3555,10 @@ html.is-deck .dk-page{animation:none!important;transform:none!important;filter:n
         ps.forEach((p,k)=>{p.toggleAttribute('inert',k!==i);p.setAttribute('aria-hidden',k!==i)})}
       function go(k,instant){k=Math.max(0,Math.min(n-1,k));if(k!==i)moved=true;i=k;tr.classList.toggle('drag',!!instant);tr.style.transform='translate3d('+(-i*100)+'%,0,0)';ps[i].scrollTop=0;lock=performance.now()+700;paint()}
       /* 標題高度對齊首頁「我們能為品牌做的事」 */
+      window.__stdTop=function(k){const hb=document.querySelector('#gnav .hb-top'),hbB=hb?hb.getBoundingClientRect().bottom:60;return Math.round(Math.max(hbB+(innerWidth<=760?(innerHeight<600?10:22):34),homeImg()*(k||0.7)))};
       function homeImg(){const w=innerWidth,h=innerHeight,c=window.__hImg&&window.__hImg[w+'x'+h];if(c)return c;return Math.round(w<=760?h*.17:h*.21)}
       function homeT(){const w=innerWidth,h=innerHeight,c=window.__hT&&window.__hT[w+'x'+h];if(c)return c;const mob=w<=760,top=mob?h*.17:h*.21,ch=Math.round(mob?Math.min(h*.13,112):Math.min(h*.17,w*.108));return Math.round(top+ch+(mob?60:64)+(mob?8:30))}
-      function place(){ps.forEach(p=>{const top=p.querySelector('[data-top]'),t=top||p.querySelector('.ax-h');let T=top?homeImg():homeT();if(top&&top.dataset.topk){const hb=document.querySelector('#gnav .hb-top'),hbB=hb?hb.getBoundingClientRect().bottom:60;T=Math.round(Math.max(hbB+(innerWidth<=760?(innerHeight<600?10:22):34),T*+top.dataset.topk))}if(!t)return;p.classList.remove('cmp','cmp2');p.classList.remove('cmp3');for(const c of ['','cmp','cmp2','cmp3']){if(c)p.classList.add(c);fit(p,t,T);if(window.__scFit&&p.classList.contains('sv-one'))window.__scFit();if(p.scrollHeight<=p.clientHeight+1)break}})}
+      function place(){ps.forEach(p=>{const top=p.querySelector('[data-top]'),t=top||p.querySelector('.ax-h');let T=top?homeImg():homeT();if(top&&top.dataset.topk){const hb=document.querySelector('#gnav .hb-top'),hbB=hb?hb.getBoundingClientRect().bottom:60;T=Math.round(Math.max(hbB+(innerWidth<=760?(innerHeight<600?10:22):34),T*+top.dataset.topk))}if(!t)return;p.classList.remove('cmp','cmp2');p.classList.remove('cmp3');for(const c of ['','cmp','cmp2','cmp3']){if(c)p.classList.add(c);fit(p,t,T);if(p.classList.contains('wk-p'))break;if(window.__scFit&&p.classList.contains('sv-one'))window.__scFit();if(p.scrollHeight<=p.clientHeight+1)break}})}
       function fit(p,t,T){p.style.paddingTop='0px';let off=0,el=t;while(el&&el!==p){off+=el.offsetTop;el=el.offsetParent}if(el!==p){off=t.getBoundingClientRect().top-p.getBoundingClientRect().top}p.style.paddingTop=Math.max(70,Math.round(T-off))+'px'}
       function align(){place();const lg=document.querySelector('#gnav .hb-brand');if(lg){const r=lg.getBoundingClientRect();if(r.width){dk.style.setProperty('--arrL',Math.round(r.left)+'px');dk.style.setProperty('--arrR',Math.round(r.left)+'px')}}}
       dots.forEach((d,k)=>d.addEventListener('click',()=>go(k)));arrs.forEach(a=>a.addEventListener('click',()=>go(i+ +a.dataset.dir)));
@@ -3970,7 +4010,7 @@ pv.addEventListener('click',function(){step(-1)});nx.addEventListener('click',fu
 g.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);addEventListener('hashchange',function(){setTimeout(function(){g.scrollLeft=0;upd()},60)});
 document.getElementById('wf')&&document.getElementById('wf').addEventListener('click',function(){setTimeout(function(){g.scrollLeft=0;upd()},30)});
 g.addEventListener('wheel',function(e){var max=g.scrollWidth-g.clientWidth;if(max<=0)return;var d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;if((d<0&&g.scrollLeft<=0)||(d>0&&g.scrollLeft>=max))return;e.preventDefault();e.stopPropagation();g.scrollLeft+=d},{passive:false});
-var dn=null;g.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button)return;dn={x:e.clientX,l:g.scrollLeft,m:false}});
+var dn=null;g.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button)return;if(g.scrollWidth<=g.clientWidth+2)return;dn={x:e.clientX,l:g.scrollLeft,m:false}});
 addEventListener('pointermove',function(e){if(!dn)return;var dx=e.clientX-dn.x;if(!dn.m&&Math.abs(dx)>6){dn.m=true;g.classList.add('drag')}if(dn.m)g.scrollLeft=dn.l-dx});
 addEventListener('pointerup',function(){if(!dn)return;var m=dn.m;dn=null;if(m){setTimeout(function(){g.classList.remove('drag')},0)}});
 g.addEventListener('click',function(e){if(g.classList.contains('drag')){e.preventDefault();e.stopPropagation()}},true);
